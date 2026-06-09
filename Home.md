@@ -23,6 +23,8 @@ Skills are commands you type in the chat, prefixed with `/`. The agent executes 
 | [drupal-logs](drupal-logs) | Show recent Drupal watchdog logs |
 | [drupal-debug](drupal-debug) | Diagnose errors — watchdog, PHP errors, config issues |
 | [drupal-perf](drupal-perf) | Analyse performance — caches, slow queries, bottlenecks |
+| [drupal-plan-run](drupal-plan-run) | Execute a plan step by step, updating checkboxes as each step completes |
+| [drupal-plan-validate](drupal-plan-validate) | Run the verification checks of a plan and update its status |
 
 ## Writing Skills
 
