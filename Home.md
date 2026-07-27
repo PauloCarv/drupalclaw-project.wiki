@@ -26,6 +26,12 @@ Skills are commands you type in the chat, prefixed with `/`. The agent executes 
 | [drupal-plan-run](drupal-plan-run) | Execute a plan step by step, updating checkboxes as each step completes |
 | [drupal-plan-validate](drupal-plan-validate) | Run the verification checks of a plan and update its status |
 
+## Marketplace
+
+The Marketplace tab lets you browse and install skills from any external catalog without leaving the workspace.
+
+- [Marketplace](Marketplace) — browsing catalogs, installing skills, catalog format reference
+
 ## Writing Skills
 
 - [Creating a Custom Skill](Creating-a-Custom-Skill) — step-by-step guide to writing a new SKILL.md
