@@ -1,6 +1,6 @@
 # Updating
 
-DrupalClaw uses [semantic versioning](https://semver.org). Images are published to GHCR with version tags (`1.5.0`, `1.5`) and `latest`. Release notes are on the [Releases](https://github.com/PauloCarv/drupalclaw-project/releases) page.
+DrupalClaw uses [semantic versioning](https://semver.org). Images are published to GHCR with version tags (`1.5.2`, `1.5`) and `latest`. Release notes are on the [Releases](https://github.com/PauloCarv/drupalclaw-project/releases) page.
 
 ## Update to the latest version
 
@@ -19,7 +19,7 @@ Your data is safe: the Drupal project, chat history, flows, plans and provider c
 Edit `docker/docker-compose.yml`:
 
 ```yaml
-image: ghcr.io/paulocarv/drupalclaw-project:1.5.0
+image: ghcr.io/paulocarv/drupalclaw-project:1.5.2
 ```
 
 ## How skills are updated
