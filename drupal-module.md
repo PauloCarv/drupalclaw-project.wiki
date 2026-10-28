@@ -56,5 +56,6 @@ The agent runs `drush en my_module` to enable the module and then `drush cr` to 
 ## Related skills
 
 - [drupal-install](drupal-install) — install a contrib module instead
+- [drupal-contrib](drupal-contrib) — prepare your module for drupal.org
 - [drupal-analyze](drupal-analyze) — lint your new module
 - [drupal-cr](drupal-cr) — rebuild caches after changes

@@ -32,6 +32,13 @@ Skills are the operations the agent knows how to run step by step. Invoke one by
 | [drupal-module](drupal-module) | Scaffold a new custom module with boilerplate structure |
 | [drupal-install](drupal-install) | Install a contrib module via Composer and enable it |
 
+### Themes and contribution
+
+| Skill | Description |
+|---|---|
+| [drupal-theme](drupal-theme) | Interactive theme creation: Starterkit, sub-theme or minimal, with regions, styling and extras |
+| [drupal-contrib](drupal-contrib) | Audit a custom module or theme and prepare it for drupal.org: metadata, composer.json, README, CI, tests, release |
+
 ### Code quality
 
 | Skill | Description |
