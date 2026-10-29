@@ -2,7 +2,7 @@
 
 The Marketplace tab lets you browse and install skills from any external skill catalog — directly from the workspace, without leaving the browser.
 
-DrupalClaw is **catalog-agnostic**: it works with any source that exposes skills in the open `drupalclaw-marketplace.json` format, whether public or private.
+DrupalClaw is **catalog-agnostic**: it works with any GitHub repository that contains skills (folders with a `SKILL.md`), and with any source that exposes skills in the open `drupalclaw-marketplace.json` format, whether public or private.
 
 ## Using the Marketplace
 
@@ -12,6 +12,10 @@ DrupalClaw is **catalog-agnostic**: it works with any source that exposes skills
 2. Paste a catalog URL into the input field and click **Fetch**
 3. The catalog name and available skills appear below
 
+For a GitHub repository, paste its URL (for example `https://github.com/obra/superpowers`). DrupalClaw scans the repository for folders that contain a `SKILL.md`, wherever they are (`skills/`, `plugins/*/skills/`, `.claude/skills/`, the repository root). To list only part of a repository, use a URL such as `https://github.com/owner/repo/tree/main/skills`.
+
+Fetching a repository costs one GitHub API request. Anonymous requests are limited to 60 per hour per IP address, so for private repositories or heavy use enter a GitHub token in the Marketplace.
+
 ### Installing a skill
 
 1. Browse or search the catalog
@@ -20,9 +24,15 @@ DrupalClaw is **catalog-agnostic**: it works with any source that exposes skills
 
 Installed skills appear immediately in the Skills panel and in chat autocomplete, alongside built-in ones. They can also be used as steps in Flows.
 
+Skills found in a GitHub repository are installed as a whole folder, so scripts and reference files come along with the `SKILL.md`.
+
+### Updating a skill
+
+Installed skills show an **Update** button next to **Installed**. It downloads the current version from the catalog over the installed copy. Files that were removed upstream are not deleted locally.
+
 ### Removing a skill
 
-Delete the skill directory from `/workspace/.pi/skills/<catalog-slug>-<skill-name>/` and send `/restart`.
+Removing a catalog from the list in the Marketplace tab also deletes the skill folders installed from it. To remove a single skill, delete `/workspace/.pi/skills/<catalog-slug>-<skill-name>/` and send `/restart`.
 
 ## Catalog format
 
@@ -72,7 +82,7 @@ If `"auth": "token"` is set, DrupalClaw prompts once for a bearer token and stor
 
 ## Installed skill location
 
-Skills are written to `/workspace/.pi/skills/<catalog-slug>-<skill-name>/SKILL.md`. They are treated identically to built-in skills by the agent.
+Skills are written to `/workspace/.pi/skills/<catalog-slug>-<skill-name>/` (the `SKILL.md` plus any scripts or reference files from the repository). They are treated identically to built-in skills by the agent.
 
 After a `/restart`, the skill is available as:
 - A chat command: type the skill name or `/skill:<catalog-slug>-<skill-name>`
